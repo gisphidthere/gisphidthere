@@ -3,12 +3,12 @@
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Ahmed-Tedj-Eddine-Ramoul&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
+  <img src="https://streak-stats.demolab.com?user=gisphidthere&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
 </div>
 
 ###
 <div align="center">
-<img align="center" height="200" src="https://raw.githubusercontent.com/Ahmed-Tedj-Eddine-Ramoul/Ahmed-Tedj-Eddine-Ramoul/main/profile.gif" />  
+<img align="center" height="200" src="https://raw.githubusercontent.com/gisphidthere/gisphidthere/main/profile.gif" />  
 </div>
 
 
